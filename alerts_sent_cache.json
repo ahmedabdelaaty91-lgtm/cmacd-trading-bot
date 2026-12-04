@@ -1,6 +1,10 @@
 {
   "date": "2026-12-04",
   "sent_keys": [
-    "ALGO"
+    "FF",
+    "ALGO",
+    "WIF",
+    "EDEN",
+    "XPL"
   ]
 }
