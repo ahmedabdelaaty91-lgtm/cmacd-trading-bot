@@ -1,34 +1,6 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "sent_keys": [
-    "REZ",
-    "QTUM",
-    "AVAX",
-    "BANANA",
-    "SIGN",
-    "C",
-    "LINEA",
-    "PYTH",
-    "OSMO",
-    "PROVE",
-    "ZK",
-    "TURBO",
-    "DASH",
-    "ATOM",
-    "SUI",
-    "ZAMA",
-    "NIL",
-    "C98",
-    "SEI",
-    "XAI",
-    "GUN",
-    "SOMI",
-    "MET",
-    "TST",
-    "KMNO",
-    "IMX",
-    "KSM",
-    "ZKC",
-    "PEOPLE"
+    "C98"
   ]
 }
